@@ -1,0 +1,26 @@
+body {
+  margin: 0;
+  overflow: hidden;
+  background: black;
+}
+
+#webcam {
+  position: fixed;
+  bottom: 10px;
+  right: 10px;
+  width: 240px;
+  height: 180px;
+  object-fit: cover;
+  border-radius: 12px;
+  border: 2px solid #00ffcc;
+  opacity: 0.85;
+  z-index: 10;
+  background: black;
+  transform: scaleX(-1);
+}
+
+#three-canvas {
+  width: 100vw;
+  height: 100vh;
+  display: block;
+}
